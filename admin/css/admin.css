@@ -1,0 +1,248 @@
+/**
+ * Teknup AI Mastering - Admin Styles
+ * Design System: Rouge foncé dominant avec accents rouges
+ */
+
+:root {
+	--teknup-red-dark: #8B0000;
+	--teknup-red-light: #DC143C;
+	--teknup-red-bordeaux: #6B1321;
+	--teknup-white: #FFFFFF;
+	--teknup-gray-light: #CCCCCC;
+	--teknup-gray-dark: #333333;
+	--teknup-bg-dark: #1a1a1a;
+	--teknup-transition: all 0.3s ease;
+}
+
+/* Dashboard Grid */
+.teknup-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+	margin: 30px 0;
+}
+
+.teknup-stat-card {
+	background: linear-gradient(135deg, var(--teknup-red-dark), var(--teknup-red-bordeaux));
+	color: var(--teknup-white);
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 15px rgba(139, 0, 0, 0.2);
+	transition: var(--teknup-transition);
+}
+
+.teknup-stat-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 25px rgba(220, 20, 60, 0.4);
+}
+
+.teknup-stat-card h3 {
+	color: var(--teknup-white);
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	margin: 0 0 15px 0;
+	font-weight: 600;
+}
+
+.teknup-stat-number {
+	font-size: 48px;
+	font-weight: bold;
+	margin: 0;
+	color: var(--teknup-white);
+	text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Dashboard Row */
+.teknup-dashboard-row {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 20px;
+	margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+	.teknup-dashboard-row {
+		grid-template-columns: 1fr;
+	}
+}
+
+.teknup-dashboard-col-8,
+.teknup-dashboard-col-4 {
+	width: 100%;
+}
+
+/* Card */
+.teknup-card {
+	background: var(--teknup-white);
+	border: 1px solid rgba(139, 0, 0, 0.1);
+	border-radius: 12px;
+	padding: 25px;
+	margin: 20px 0;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.teknup-card h2 {
+	color: var(--teknup-red-dark);
+	font-size: 20px;
+	text-transform: uppercase;
+	letter-spacing: 1.5px;
+	margin: 0 0 20px 0;
+	padding-bottom: 15px;
+	border-bottom: 2px solid var(--teknup-red-dark);
+}
+
+/* Status Badges */
+.teknup-status-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.teknup-status-badge.pending {
+	background: #FFA500;
+	color: var(--teknup-white);
+}
+
+.teknup-status-badge.processing {
+	background: #4169E1;
+	color: var(--teknup-white);
+}
+
+.teknup-status-badge.completed {
+	background: #32CD32;
+	color: var(--teknup-white);
+}
+
+.teknup-status-badge.failed {
+	background: var(--teknup-red-dark);
+	color: var(--teknup-white);
+}
+
+/* Metrics */
+.teknup-metric {
+	margin: 20px 0;
+	padding: 20px;
+	background: linear-gradient(135deg, rgba(139, 0, 0, 0.05), rgba(220, 20, 60, 0.05));
+	border-left: 4px solid var(--teknup-red-dark);
+	border-radius: 8px;
+}
+
+.teknup-metric h3 {
+	color: var(--teknup-red-dark);
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 1.5px;
+	margin: 0 0 10px 0;
+}
+
+.teknup-metric-value {
+	font-size: 32px;
+	font-weight: bold;
+	color: var(--teknup-red-dark);
+	margin: 0;
+}
+
+/* Filters */
+.teknup-filters {
+	background: var(--teknup-white);
+	padding: 20px;
+	border-radius: 8px;
+	margin: 20px 0;
+	border: 1px solid rgba(139, 0, 0, 0.1);
+}
+
+.teknup-filters select,
+.teknup-filters input {
+	margin-right: 10px;
+	border-color: rgba(139, 0, 0, 0.3);
+}
+
+.teknup-filters select:focus,
+.teknup-filters input:focus {
+	border-color: var(--teknup-red-dark);
+	box-shadow: 0 0 0 1px var(--teknup-red-dark);
+}
+
+/* Buttons */
+.button-primary,
+.teknup-button-primary {
+	background: linear-gradient(135deg, var(--teknup-red-dark), var(--teknup-red-light)) !important;
+	border: none !important;
+	box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3) !important;
+	transition: var(--teknup-transition) !important;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-weight: 600;
+}
+
+.button-primary:hover,
+.teknup-button-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 20px rgba(220, 20, 60, 0.4) !important;
+}
+
+/* Error Message */
+.teknup-error {
+	color: var(--teknup-red-dark);
+	font-style: italic;
+}
+
+/* Log Levels */
+.teknup-log-level {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 15px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.teknup-log-info {
+	background: #E3F2FD;
+	color: #1976D2;
+}
+
+.teknup-log-warning {
+	background: #FFF3E0;
+	color: #F57C00;
+}
+
+.teknup-log-error {
+	background: #FFEBEE;
+	color: var(--teknup-red-dark);
+}
+
+/* Tables */
+.wp-list-table.widefat {
+	border: 1px solid rgba(139, 0, 0, 0.1);
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.wp-list-table thead th {
+	background: linear-gradient(135deg, var(--teknup-red-dark), var(--teknup-red-bordeaux));
+	color: var(--teknup-white);
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 12px;
+	border-bottom: none;
+}
+
+.wp-list-table tbody tr:hover {
+	background: rgba(139, 0, 0, 0.02);
+}
+
+/* System Info Table */
+.teknup-admin-settings .widefat td {
+	padding: 15px;
+}
+
+.teknup-admin-settings .widefat td:first-child {
+	font-weight: 600;
+	color: var(--teknup-red-dark);
+}
